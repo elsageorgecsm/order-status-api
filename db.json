@@ -1,0 +1,24 @@
+{
+  "orders": [
+    {
+      "order_id": "7845A9",
+      "status": "shipped",
+      "estimated_delivery": "2025-01-05"
+    },
+    {
+      "order_id": "12345",
+      "status": "processing",
+      "estimated_delivery": "2025-01-10"
+    },
+    {
+      "order_id": "A9B8C7",
+      "status": "delivered",
+      "estimated_delivery": "2024-12-28"
+    },
+    {
+      "order_id": "99887",
+      "status": "cancelled",
+      "estimated_delivery": null
+    }
+  ]
+}
